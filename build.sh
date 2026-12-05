@@ -3,7 +3,7 @@
 set -euo pipefail
 
 # renovate: datasource=github-tags depName=int128/kubelogin
-KUBELOGIN_VERSION=v1.36.4
+KUBELOGIN_VERSION=v1.36.5
 # renovate: datasource=github-tags depName=android/ndk versioning=semver-coerced
 NDK_VERSION=r26
 
